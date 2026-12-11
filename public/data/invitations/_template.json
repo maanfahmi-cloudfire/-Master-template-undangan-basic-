@@ -1,0 +1,40 @@
+{
+  "slug": "nama-pasangan",
+  "theme": "ivory-gold",
+  "groomName": "Nama Lengkap Mempelai Pria",
+  "groomNickname": "Panggilan Pria",
+  "groomParents": "Putra dari Bapak ... & Ibu ...",
+  "groomPhoto": "/data/images/nama-pasangan/groom.jpg",
+  "brideName": "Nama Lengkap Mempelai Wanita",
+  "brideNickname": "Panggilan Wanita",
+  "brideParents": "Putri dari Bapak ... & Ibu ...",
+  "bridePhoto": "/data/images/nama-pasangan/bride.jpg",
+  "weddingDate": "Hari, Tanggal Bulan Tahun",
+  "coverImage": "/data/images/nama-pasangan/cover.jpg",
+  "closingImage": "/data/images/nama-pasangan/cover.jpg",
+  "openingGreeting": "Dengan Penuh Kebahagiaan",
+  "openingText": "Dengan memohon doa restu, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan berbagi kebahagiaan pada hari pernikahan kami.",
+  "akad": {
+    "enabled": true,
+    "title": "Akad Nikah",
+    "date": "Hari, Tanggal Bulan Tahun",
+    "time": "08.00 – 10.00 WIB",
+    "venue": "Nama Gedung / Tempat",
+    "address": "Alamat Singkat Acara"
+  },
+  "reception": {
+    "enabled": true,
+    "title": "Resepsi Pernikahan",
+    "date": "Hari, Tanggal Bulan Tahun",
+    "time": "11.00 – 14.00 WIB",
+    "venue": "Nama Gedung / Tempat",
+    "address": "Alamat Singkat Acara"
+  },
+  "venueName": "Nama Gedung / Tempat",
+  "venueAddress": "Alamat Lengkap Lokasi Acara",
+  "googleMapsUrl": "https://maps.google.com/?q=Nama+Lokasi",
+  "googleMapsEmbedUrl": "",
+  "closingText": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.",
+  "showGallery": false,
+  "galleryImages": []
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "budi-rina",
+  "theme": "dusty-rose",
+  "groomName": "Budi Hartono",
+  "groomNickname": "Budi",
+  "groomParents": "Putra kedua dari Bapak Agus Salim & Ibu Endang Susilowati",
+  "groomPhoto": "/assets/placeholder-groom.svg",
+  "brideName": "Rina Kusuma",
+  "brideNickname": "Rina",
+  "brideParents": "Putri pertama dari Bapak Joko Prasetyo & Ibu Kartini",
+  "bridePhoto": "/assets/placeholder-bride.svg",
+  "weddingDate": "Sabtu, 24 Januari 2027",
+  "coverImage": "/assets/demo-cover.svg",
+  "closingImage": "/assets/demo-cover.svg",
+  "openingGreeting": "Dengan Penuh Cinta",
+  "openingText": "Tiada kata yang lebih indah selain berbagi kebahagiaan bersama orang-orang terkasih di hari yang telah kami nantikan.",
+  "akad": {
+    "enabled": true,
+    "title": "Akad Nikah",
+    "date": "Sabtu, 24 Januari 2027",
+    "time": "08.30 – 10.00 WIB",
+    "venue": "Gedung Serbaguna Melati",
+    "address": "Jl. Diponegoro No. 12, Surabaya"
+  },
+  "reception": {
+    "enabled": true,
+    "title": "Resepsi Pernikahan",
+    "date": "Sabtu, 24 Januari 2027",
+    "time": "11.00 – 15.00 WIB",
+    "venue": "Gedung Serbaguna Melati",
+    "address": "Jl. Diponegoro No. 12, Surabaya"
+  },
+  "venueName": "Gedung Serbaguna Melati",
+  "venueAddress": "Jl. Pangeran Diponegoro No. 12, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241",
+  "googleMapsUrl": "https://maps.google.com/?q=Diponegoro+Surabaya",
+  "googleMapsEmbedUrl": "",
+  "closingText": "Atas kehadiran serta doa restu yang diberikan, kami ucapkan terima kasih yang sebesar-besarnya.",
+  "showGallery": false,
+  "galleryImages": []
+}

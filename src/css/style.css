@@ -1,0 +1,927 @@
+/* ==========================================================================
+   MASTER TEMPLATE UNDANGAN PERNIKAHAN DIGITAL — WEBSITE BASIC
+   Theme: Elegant Luxury Wedding (Ivory, Cream & Champagne Gold)
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --color-ivory: #FAF8F2;
+  --color-cream: #F0E9DC;
+  --color-gold: #C6A66B;
+  --color-gold-dark: #A5854A;
+  --color-gold-light: rgba(198, 166, 107, 0.16);
+  --color-soft-brown: #8C7865;
+  --color-dark-text: #38332E;
+  --color-white: #FFFFFF;
+
+  /* Semantic Tokens */
+  --bg-primary: var(--color-ivory);
+  --bg-secondary: var(--color-cream);
+  --bg-card: rgba(255, 255, 255, 0.82);
+  --border-subtle: rgba(198, 166, 107, 0.35);
+  --border-strong: rgba(198, 166, 107, 0.65);
+  --text-main: var(--color-dark-text);
+  --text-muted: var(--color-soft-brown);
+  --accent: var(--color-gold);
+  --accent-hover: var(--color-gold-dark);
+  --shadow-soft: 0 12px 36px rgba(56, 51, 46, 0.06);
+  --shadow-card: 0 8px 28px rgba(56, 51, 46, 0.05);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --container-max: 920px;
+  --container-narrow: 680px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+}
+
+/* Optional Preset Themes via [data-theme] */
+[data-theme="sage-ivory"] {
+  --color-ivory: #F7F8F4;
+  --color-cream: #E8ECE2;
+  --color-gold: #7E9178;
+  --color-gold-dark: #5F7359;
+  --color-gold-light: rgba(126, 145, 120, 0.16);
+  --color-soft-brown: #687365;
+  --color-dark-text: #2D332C;
+}
+
+[data-theme="dusty-rose"] {
+  --color-ivory: #FBF7F6;
+  --color-cream: #F3E6E4;
+  --color-gold: #B98382;
+  --color-gold-dark: #9B6564;
+  --color-gold-light: rgba(185, 131, 130, 0.16);
+  --color-soft-brown: #846968;
+  --color-dark-text: #3B2D2D;
+}
+
+[data-theme="midnight-champagne"] {
+  --color-ivory: #F8F7F4;
+  --color-cream: #ECEAE4;
+  --color-gold: #B4945B;
+  --color-gold-dark: #8E713F;
+  --color-gold-light: rgba(180, 148, 91, 0.16);
+  --color-soft-brown: #5F636E;
+  --color-dark-text: #20242E;
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.cover-active {
+  overflow: hidden;
+  height: 100dvh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+a {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* Utility Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.container--narrow {
+  max-width: var(--container-narrow);
+}
+
+/* Typography Helpers */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent-hover);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.18;
+  color: var(--text-main);
+  letter-spacing: 0.01em;
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  max-width: 520px;
+  margin-inline: auto;
+  margin-top: 0.75rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  padding: 0.8rem 1.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.btn--primary {
+  background-color: var(--accent);
+  color: var(--color-white);
+  box-shadow: 0 8px 22px rgba(198, 166, 107, 0.28);
+}
+
+.btn--primary:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(198, 166, 107, 0.35);
+}
+
+.btn--outline {
+  background-color: rgba(255, 255, 255, 0.75);
+  color: var(--text-main);
+  border: 1px solid var(--border-strong);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-white);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.btn__icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Botanical / Floral Ornaments */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 1.5rem auto;
+  width: 100%;
+  max-width: 240px;
+  color: var(--accent);
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-strong), transparent);
+}
+
+.ornament-svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   LOADING & NOT FOUND STATES
+   ========================================================================== */
+.app-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: var(--bg-primary);
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.app-loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.app-loader__spinner {
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--color-gold-light);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+.app-loader__text {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.not-found {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background: radial-gradient(circle at top, var(--bg-secondary), var(--bg-primary) 65%);
+}
+
+.not-found__card {
+  max-width: 480px;
+  width: 100%;
+  padding: 3rem 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.not-found__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.not-found__desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+}
+
+/* ==========================================================================
+   SECTION 1 — COVER / PEMBUKA
+   ========================================================================== */
+.cover {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1.25rem;
+  background-color: var(--color-dark-text);
+  overflow: hidden;
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.75s ease;
+}
+
+.cover--closing {
+  opacity: 0;
+  transform: translateY(-28px) scale(1.02);
+  pointer-events: none;
+}
+
+.cover--hidden {
+  display: none;
+}
+
+.cover__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scale(1.04);
+  transition: transform 8s ease-out;
+}
+
+.cover__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(36, 31, 26, 0.56) 0%,
+    rgba(36, 31, 26, 0.45) 45%,
+    rgba(36, 31, 26, 0.74) 100%
+  );
+}
+
+.cover__frame {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  padding: 2.5rem 1.75rem;
+  text-align: center;
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: var(--radius-lg);
+  background: rgba(250, 248, 242, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+}
+
+.cover__frame::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(198, 166, 107, 0.45);
+  border-radius: calc(var(--radius-lg) - 6px);
+  pointer-events: none;
+}
+
+.cover__ornament {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 1rem;
+  color: var(--color-gold);
+  opacity: 0.95;
+}
+
+.cover__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.86);
+  margin-bottom: 0.85rem;
+}
+
+.cover__names {
+  font-family: var(--font-serif);
+  font-size: clamp(2.35rem, 8vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: 0.02em;
+  color: var(--color-white);
+  margin-bottom: 0.65rem;
+}
+
+.cover__amp {
+  display: inline-block;
+  font-style: italic;
+  color: var(--color-gold);
+  margin-inline: 0.25rem;
+}
+
+.cover__date {
+  font-size: 0.88rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.75rem;
+}
+
+.cover__guest-box {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.cover__guest-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 0.3rem;
+}
+
+.cover__guest-name {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--color-white);
+  word-break: break-word;
+}
+
+.cover__cta {
+  width: 100%;
+  max-width: 240px;
+}
+
+/* ==========================================================================
+   MAIN INVITATION SECTIONS
+   ========================================================================== */
+.invitation-main {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.invitation-main.is-visible {
+  opacity: 1;
+}
+
+.section {
+  position: relative;
+  padding: 4.5rem 0;
+}
+
+.section--cream {
+  background-color: var(--bg-secondary);
+}
+
+.section--ivory {
+  background-color: var(--bg-primary);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.75rem;
+}
+
+/* ==========================================================================
+   SECTION 2 — PEMBUKAAN & SALAM
+   ========================================================================== */
+.opening {
+  text-align: center;
+  padding-top: 5.5rem;
+}
+
+.opening__card {
+  position: relative;
+  padding: 3rem 1.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.opening__greeting {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+.opening__quote {
+  font-size: 0.98rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 560px;
+  margin-inline: auto;
+  white-space: pre-line;
+}
+
+.opening__couple {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 5vw, 2.5rem);
+  font-weight: 500;
+  color: var(--text-main);
+  margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   SECTION 3 — PROFIL KEDUA MEMPELAI
+   ========================================================================== */
+.couple-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+.couple-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.couple-card__photo-wrap {
+  position: relative;
+  width: 190px;
+  aspect-ratio: 3 / 4;
+  padding: 7px;
+  border: 1px solid var(--border-strong);
+  border-radius: 120px 120px 18px 18px;
+  background: var(--color-white);
+  margin-bottom: 1.5rem;
+}
+
+.couple-card__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 112px 112px 12px 12px;
+  background-color: var(--bg-secondary);
+}
+
+.couple-card__role {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-hover);
+  margin-bottom: 0.4rem;
+}
+
+.couple-card__name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-main);
+  margin-bottom: 0.35rem;
+}
+
+.couple-card__nickname {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.couple-card__parents {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  max-width: 280px;
+}
+
+.couple-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  font-style: italic;
+  color: var(--accent);
+  line-height: 1;
+}
+
+/* ==========================================================================
+   SECTION 4 — DETAIL ACARA PERNIKAHAN
+   ========================================================================== */
+.events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.events-grid--single {
+  max-width: 480px;
+  margin-inline: auto;
+}
+
+.event-card {
+  position: relative;
+  padding: 2.25rem 1.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.event-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 3px;
+  background-color: var(--accent);
+  border-radius: 0 0 4px 4px;
+}
+
+.event-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 1.35rem;
+}
+
+.event-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  text-align: left;
+  max-width: 340px;
+  margin-inline: auto;
+}
+
+.event-card__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.event-card__icon {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-hover);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.event-card__meta-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SECTION 5 — LOKASI / GOOGLE MAPS
+   ========================================================================== */
+.location-card {
+  padding: 2.25rem 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.location-card__venue {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.location-card__address {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  max-width: 520px;
+  margin-inline: auto;
+  margin-bottom: 1.5rem;
+}
+
+.location-card__map-wrap {
+  margin-top: 1.75rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-secondary);
+  aspect-ratio: 16 / 10;
+}
+
+.location-card__iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ==========================================================================
+   SECTION 6 — GALERI FOTO (OPSIONAL)
+   ========================================================================== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-secondary);
+  cursor: pointer;
+}
+
+.gallery-item__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-item:hover .gallery-item__img {
+  transform: scale(1.06);
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(24, 21, 18, 0.92);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox__img {
+  max-width: 92vw;
+  max-height: 82dvh;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.lightbox__btn {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+  transition: background-color 0.2s ease;
+}
+
+.lightbox__btn:hover {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.lightbox__btn--close {
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+.lightbox__btn--prev {
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox__btn--next {
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ==========================================================================
+   SECTION 7 — PENUTUP & SHARE
+   ========================================================================== */
+.closing {
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.closing__photo-wrap {
+  width: 150px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 1.75rem;
+  padding: 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.closing__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.closing__text {
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin: 0 auto 1.5rem;
+  white-space: pre-line;
+}
+
+.closing__couple {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  font-weight: 500;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-bottom: 3rem;
+}
+
+.site-footer {
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(16px);
+  z-index: 350;
+  padding: 0.7rem 1.25rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-dark-text);
+  color: var(--color-white);
+  font-size: 0.84rem;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "raka-aulia",
+  "theme": "ivory-gold",
+  "groomName": "Raka Pratama, S.T.",
+  "groomNickname": "Raka",
+  "groomParents": "Putra pertama dari Bapak Hendra Wijaya & Ibu Ratna Sari",
+  "groomPhoto": "/data/images/raka-aulia/groom.jpg",
+  "brideName": "Aulia Rahmawati, S.E.",
+  "brideNickname": "Aulia",
+  "brideParents": "Putri kedua dari Bapak Surya Darmawan & Ibu Dewi Lestari",
+  "bridePhoto": "/data/images/raka-aulia/bride.jpg",
+  "weddingDate": "Sabtu, 20 Desember 2026",
+  "coverImage": "/assets/demo-cover.svg",
+  "closingImage": "/assets/demo-cover.svg",
+  "openingGreeting": "Dengan Penuh Syukur & Bahagia",
+  "openingText": "Perjalanan panjang telah mempertemukan dua langkah menjadi satu tujuan.\n\nDengan penuh kerendahan hati, kami mengundang Anda untuk menjadi saksi dan bagian dari hari istimewa kami.",
+  "akad": {
+    "enabled": true,
+    "title": "Akad Nikah",
+    "date": "Sabtu, 20 Desember 2026",
+    "time": "08.00 – 10.00 WIB",
+    "venue": "Pavilion Taman Kemang",
+    "address": "Jl. Kemang Raya No. 88, Jakarta Selatan"
+  },
+  "reception": {
+    "enabled": true,
+    "title": "Resepsi Pernikahan",
+    "date": "Sabtu, 20 Desember 2026",
+    "time": "11.00 – 14.00 WIB",
+    "venue": "Grand Ballroom Taman Kemang",
+    "address": "Jl. Kemang Raya No. 88, Jakarta Selatan"
+  },
+  "venueName": "Grand Ballroom Taman Kemang",
+  "venueAddress": "Jl. Kemang Raya No. 88, Bangka, Mampang Prapatan, Jakarta Selatan 12730",
+  "googleMapsUrl": "https://maps.google.com/?q=Kemang+Raya+Jakarta+Selatan",
+  "googleMapsEmbedUrl": "https://www.google.com/maps?q=Kemang+Raya+Jakarta+Selatan&output=embed",
+  "closingText": "Kehadiran dan doa restu Anda adalah hadiah terindah bagi awal perjalanan kami bersama.\n\nTerima kasih telah berbagi kebahagiaan bersama kami.",
+  "showGallery": true,
+  "galleryImages": [
+    "/data/images/raka-aulia/galeri-1.jpg",
+    "/data/images/raka-aulia/galeri-2.jpg"
+  ]
+}

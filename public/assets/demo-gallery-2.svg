@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#FAF8F2"/>
+  <rect x="36" y="36" width="728" height="928" rx="18" fill="none" stroke="#C6A66B" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="400" cy="460" r="140" fill="none" stroke="#8C7865" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="400" y="475" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#8C7865" fill-opacity="0.65">Moment II</text>
+</svg>

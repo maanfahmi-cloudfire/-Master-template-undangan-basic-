@@ -1,0 +1,35 @@
+{
+  "slug": "andi-siti",
+  "theme": "sage-ivory",
+  "groomName": "Andi Nugroho, S.Kom.",
+  "groomNickname": "Andi",
+  "groomParents": "Putra bungsu dari Bapak Bambang Santoso & Ibu Sri Mulyani",
+  "groomPhoto": "/assets/placeholder-groom.svg",
+  "brideName": "Siti Nurhaliza, S.Pd.",
+  "brideNickname": "Siti",
+  "brideParents": "Putri pertama dari Bapak Ahmad Fauzi & Ibu Nuraini",
+  "bridePhoto": "/assets/placeholder-bride.svg",
+  "weddingDate": "Minggu, 10 Januari 2027",
+  "coverImage": "/assets/demo-cover.svg",
+  "closingImage": "/assets/demo-cover.svg",
+  "openingGreeting": "Undangan Pernikahan",
+  "openingText": "Dengan penuh rasa syukur dan kebahagiaan, kami bermaksud menyelenggarakan acara pernikahan kami secara sederhana dan hangat bersama keluarga serta sahabat terdekat.",
+  "akad": {
+    "enabled": true,
+    "title": "Akad & Syukuran",
+    "date": "Minggu, 10 Januari 2027",
+    "time": "09.00 – 12.00 WIB",
+    "venue": "Pendopo Asri Bandung",
+    "address": "Jl. Setiabudi No. 45, Bandung"
+  },
+  "reception": {
+    "enabled": false
+  },
+  "venueName": "Pendopo Asri Bandung",
+  "venueAddress": "Jl. Dr. Setiabudi No. 45, Hegarmanah, Kec. Cidadap, Kota Bandung, Jawa Barat 40141",
+  "googleMapsUrl": "https://maps.google.com/?q=Setiabudi+Bandung",
+  "googleMapsEmbedUrl": "https://www.google.com/maps?q=Setiabudi+Bandung&output=embed",
+  "closingText": "Terima kasih atas perhatian, doa restu, dan kehadiran Bapak/Ibu/Saudara/i pada hari bahagia kami.",
+  "showGallery": false,
+  "galleryImages": []
+}
